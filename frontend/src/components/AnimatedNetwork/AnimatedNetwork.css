@@ -1,0 +1,44 @@
+
+.network-container {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.network-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.network-line {
+  stroke: #087F99;
+  stroke-width: 0.8;
+  stroke-opacity: 0.65;
+  stroke-dasharray: 2 3;
+}
+
+.network-node {
+  fill: #087F99;
+  opacity: 0.65;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .network-container {
+    animation: none;
+  }
+}
+
+.network-pulse {
+  fill: #27D1D0;
+  filter: drop-shadow(0 0 4px #27D1D0);
+}
+
+.network-svg {
+  transform-origin: center;
+  will-change: transform;
+}
+
