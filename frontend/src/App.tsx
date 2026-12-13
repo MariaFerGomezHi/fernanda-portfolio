@@ -2,6 +2,7 @@ import { useState } from "react";
 import "./App.css";
 import Header from "./components/Header/Header";
 import AnimatedNetwork from "./components/AnimatedNetwork/AnimatedNetwork";
+import About from "./components/About/About";
 
 function App() {
   const [language, setLanguage] = useState<"es" | "en">("en");
@@ -50,6 +51,8 @@ function App() {
           <AnimatedNetwork />
         </div>
       </main>
+
+      <About language={language} />
     </>
   );
 }
